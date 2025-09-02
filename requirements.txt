@@ -1,0 +1,15 @@
+groq
+langchain
+llama-index
+faiss-cpu
+sentence-transformers
+python-dotenv
+streamlit   # if you want a UI later
+langchain-community
+PyMuPDF
+python-docx
+langchain-huggingface
+
+
+#for activation venv: .\venv\Scripts\activate
+#to run ui.py: streamlit run ui.py
